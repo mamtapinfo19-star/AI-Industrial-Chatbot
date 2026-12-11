@@ -1,0 +1,32 @@
+[
+    {
+        "text": "1. Introduction Industrial safety refers to practices and procedures that protect workers, machines and workplaces from accidents and hazards. 2. Personal Protective Equipment (PPE) PPE includes: - Safety helmets. - Safety shoes. - Protective gloves suitable for the task. - Safety goggles. - Hearing protection. - Protective clothing. Workers should use PPE according to workplace risk assessments and safety requirements. 3. Electrical Safety Electrical hazards can cause electric shock, burns and fires. Important precautions: - Never touch exposed electrical wires. - Do not operate damaged electrical equipment. - Electrical repairs must be performed by qualified personnel. - Isolate energy sources before maintenance. - Follow approved lockout/tagout procedures. 4. Machine Safety - Never",
+        "source": "industrial_safety.txt",
+        "chunk_number": 1,
+        "page": null
+    },
+    {
+        "text": "nel. - Isolate energy sources before maintenance. - Follow approved lockout/tagout procedures. 4. Machine Safety - Never remove machine guards while equipment is operating. - Keep hands and clothing away from moving components. - Use emergency stop controls when necessary. - Do not operate machinery without proper training. - Report abnormal machine behaviour. 5. Emergency Procedures In an emergency: - Activate the appropriate emergency stop if safe to do so. - Alert nearby workers. - Follow the workplace emergency response plan. - Contact the designated safety personnel. - Do not restart equipment until it is authorized. 6. Workplace Safety Benefits Industrial safety practices help prevent injuries, reduce accidents, protect equipment and improve productivity.",
+        "source": "industrial_safety.txt",
+        "chunk_number": 2,
+        "page": null
+    },
+    {
+        "text": "1. Introduction Industrial machines are used in manufacturing industries to perform operations such as cutting, drilling, lifting and material processing. Regular maintenance helps machines operate efficiently and reduces unexpected breakdowns. 2. Industrial Motor Overheating Motor overheating can occur due to excessive mechanical load, inadequate ventilation, bearing problems, voltage imbalance or other electrical and mechanical faults. Common warning signs include: - Unusually high motor temperature. - Burning smell. - Unusual vibration or noise. - Unexpected motor shutdown. 3. Motor Maintenance Recommended maintenance activities include: - Inspect motor ventilation openings. - Check for unusual vibration and noise. - Inspect bearings according to manufacturer instructions. - Check",
+        "source": "machine_maintenance.txt",
+        "chunk_number": 1,
+        "page": null
+    },
+    {
+        "text": "on openings. - Check for unusual vibration and noise. - Inspect bearings according to manufacturer instructions. - Check electrical connections by qualified personnel. - Monitor motor temperature during operation. - Maintain maintenance records. 4. Preventive Maintenance Preventive maintenance means inspecting and servicing equipment at planned intervals to reduce the possibility of unexpected failures. It includes cleaning, lubrication, inspection, testing and replacement of worn components according to manufacturer recommendations. 5. Motor Overheating Troubleshooting If a motor shows signs of overheating: - Stop operation using the approved shutdown procedure. - Isolate electrical power before inspection. - Follow lockout/tagout procedures where applicable. - Allow the motor to cool. -",
+        "source": "machine_maintenance.txt",
+        "chunk_number": 2,
+        "page": null
+    },
+    {
+        "text": "te electrical power before inspection. - Follow lockout/tagout procedures where applicable. - Allow the motor to cool. - Have qualified maintenance personnel inspect the motor. - Identify and correct the root cause before restarting. 6. Importance of Maintenance Regular maintenance improves equipment reliability, increases service life, reduces downtime and supports workplace safety.",
+        "source": "machine_maintenance.txt",
+        "chunk_number": 3,
+        "page": null
+    }
+]

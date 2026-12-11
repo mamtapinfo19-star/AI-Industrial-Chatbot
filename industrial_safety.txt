@@ -1,0 +1,42 @@
+1. Introduction
+
+Industrial safety refers to practices and procedures that protect workers, machines and workplaces from accidents and hazards.
+
+2. Personal Protective Equipment (PPE)
+
+PPE includes:
+- Safety helmets.
+- Safety shoes.
+- Protective gloves suitable for the task.
+- Safety goggles.
+- Hearing protection.
+- Protective clothing.
+Workers should use PPE according to workplace risk assessments and safety requirements.
+
+3. Electrical Safety
+
+Electrical hazards can cause electric shock, burns and fires.
+
+Important precautions:
+- Never touch exposed electrical wires.
+- Do not operate damaged electrical equipment.
+- Electrical repairs must be performed by qualified personnel.
+- Isolate energy sources before maintenance.
+- Follow approved lockout/tagout procedures.
+4. Machine Safety
+- Never remove machine guards while equipment is operating.
+- Keep hands and clothing away from moving components.
+- Use emergency stop controls when necessary.
+- Do not operate machinery without proper training.
+- Report abnormal machine behaviour.
+5. Emergency Procedures
+
+In an emergency:
+- Activate the appropriate emergency stop if safe to do so.
+- Alert nearby workers.
+- Follow the workplace emergency response plan.
+- Contact the designated safety personnel.
+- Do not restart equipment until it is authorized.
+6. Workplace Safety Benefits
+
+Industrial safety practices help prevent injuries, reduce accidents, protect equipment and improve productivity.
